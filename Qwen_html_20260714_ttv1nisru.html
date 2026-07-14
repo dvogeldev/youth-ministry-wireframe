@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Youth Ministry Wireframe - St. Nicholas</title>
+    <!-- Tailwind CSS via CDN (No build step required) -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        /* Wireframe-specific utility to give that blueprint/sketch feel */
+        .wf-box {
+            @apply bg-gray-100 border-2 border-dashed border-gray-400 rounded-md flex items-center justify-center text-gray-500 font-mono text-sm;
+        }
+        .wf-btn {
+            @apply bg-gray-200 border-2 border-gray-400 text-gray-700 font-bold py-2 px-4 rounded hover:bg-gray-300 transition-colors font-mono text-sm uppercase tracking-wide;
+        }
+        .wf-link {
+            @apply text-blue-600 underline decoration-dashed underline-offset-4 hover:text-blue-800 font-mono text-sm;
+        }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-800 font-sans antialiased">
+
+    <!-- HEADER / NAVIGATION PLACEHOLDER -->
+    <header class="bg-white border-b-2 border-gray-300">
+        <div class="max-w-7xl mx-auto px-4 py-4 flex justify-between items-center">
+            <div class="wf-box w-48 h-10">[Church Logo]</div>
+            <nav class="hidden md:flex space-x-6 font-mono text-sm text-gray-600">
+                <span class="border-b-2 border-gray-800 pb-1">Ministries</span>
+                <span>About</span>
+                <span>Services</span>
+                <span>Contact</span>
+            </nav>
+            <div class="md:hidden wf-box w-8 h-8">[☰]</div>
+        </div>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section class="max-w-7xl mx-auto px-4 py-12">
+        <div class="text-center mb-8">
+            <h1 class="text-4xl font-bold text-gray-800 mb-2 font-mono">Youth Ministry</h1>
+            <p class="text-xl text-gray-600 italic">Growing in Faith, Friendship, and Service</p>
+        </div>
+        
+        <div class="wf-box w-full h-64 md:h-80 mb-6 bg-gray-200">
+            [ Hero Image: Youth Fellowship / Parish Night Photo ]
+        </div>
+
+        <div class="text-center max-w-3xl mx-auto mb-8">
+            <p class="text-gray-600 mb-6">
+                We are committed to providing vibrant opportunities for our youth to engage in their faith through Orthodox Education, service, and fellowship.
+            </p>
+            <button class="wf-btn">Contact Youth Director</button>
+        </div>
+    </section>
+
+    <!-- MAIN CONTENT + SIDEBAR GRID -->
+    <main class="max-w-7xl mx-auto px-4 pb-16">
+        <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+            
+            <!-- LEFT COLUMN: Main Content -->
+            <div class="lg:col-span-2 space-y-8">
+                
+                <!-- TEEN Section -->
+                <article class="bg-white border-2 border-gray-300 rounded-lg p-6 shadow-sm">
+                    <div class="flex items-center justify-between mb-4">
+                        <h2 class="text-2xl font-bold text-gray-800 font-mono">TEEN (Teen SOYO)</h2>
+                        <span class="bg-gray-200 text-gray-700 text-xs font-bold px-2 py-1 rounded font-mono">MIDDLE & HIGH SCHOOL</span>
+                    </div>
+                    <div class="wf-box w-full h-40 mb-4 bg-gray-100">[Photo: Teen Retreat / Service Project]</div>
+                    <p class="text-gray-600 mb-4">Brings members to a deeper devotion to the Holy Orthodox Church, its faith, canons, and worship through fellowship and service.</p>
+                    <ul class="list-disc list-inside text-gray-600 mb-6 space-y-1 font-mono text-sm">
+                        <li>Bi-weekly Sunday meetings after Divine Liturgy</li>
+                        <li>Diocesan SOYO events and weekend retreats</li>
+                        <li>Local community service projects</li>
+                    </ul>
+                    <button class="wf-btn">View Teen Schedule & Join</button>
+                </article>
+
+                <!-- JOY Section -->
+                <article class="bg-white border-2 border-gray-300 rounded-lg p-6 shadow-sm">
+                    <div class="flex items-center justify-between mb-4">
+                        <h2 class="text-2xl font-bold text-gray-800 font-mono">JOY</h2>
+                        <span class="bg-gray-200 text-gray-700 text-xs font-bold px-2 py-1 rounded font-mono">4TH – 6TH GRADE</span>
+                    </div>
+                    <div class="wf-box w-full h-40 mb-4 bg-gray-100">[Photo: JOY Group Crafts / Games]</div>
+                    <p class="text-gray-600 mb-4">Junior Orthodox Youth. Focused on building friendships and growing in faith within the Church community in a fun, age-appropriate setting.</p>
+                    <ul class="list-disc list-inside text-gray-600 mb-6 space-y-1 font-mono text-sm">
+                        <li>Meets during Wednesday Parish Night</li>
+                        <li>Interactive Bible studies and group games</li>
+                        <li>Preparation for major church feasts</li>
+                    </ul>
+                    <button class="wf-btn">Learn More About JOY</button>
+                </article>
+
+                <!-- HOPE Section -->
+                <article class="bg-white border-2 border-gray-300 rounded-lg p-6 shadow-sm">
+                    <div class="flex items-center justify-between mb-4">
+                        <h2 class="text-2xl font-bold text-gray-800 font-mono">HOPE</h2>
+                        <span class="bg-gray-200 text-gray-700 text-xs font-bold px-2 py-1 rounded font-mono">PRESCHOOL – 3RD GRADE</span>
+                    </div>
+                    <div class="wf-box w-full h-40 mb-4 bg-gray-100">[Photo: HOPE Coloring / Story Time]</div>
+                    <p class="text-gray-600 mb-4">Highest of Potential Orthodox Christian Endeavor. Building foundational friendships and introducing the love of Christ through engaging activities.</p>
+                    <ul class="list-disc list-inside text-gray-600 mb-6 space-y-1 font-mono text-sm">
+                        <li>Core part of Wednesday Parish Night programming</li>
+                        <li>Safe, supervised, and highly interactive</li>
+                        <li><strong>Note:</strong> Parental involvement and volunteer support are highly encouraged!</li>
+                    </ul>
+                    <button class="wf-btn">Volunteer with HOPE</button>
+                </article>
+
+            </div>
+
+            <!-- RIGHT COLUMN: Sidebar (Parents Corner) -->
+            <aside class="lg:col-span-1">
+                <div class="sticky top-6 space-y-6">
+                    <div class="bg-gray-100 border-2 border-gray-400 rounded-lg p-6">
+                        <h3 class="text-xl font-bold text-gray-800 mb-4 font-mono flex items-center">
+                            <span class="mr-2">📌</span> Parents Corner
+                        </h3>
+
+                        <div class="mb-6">
+                            <h4 class="text-sm font-bold text-gray-500 uppercase tracking-wider mb-2 font-mono">Quick Links</h4>
+                            <ul class="space-y-2">
+                                <li><a href="#" class="wf-link block">📅 Youth Ministry Calendar</a></li>
+                                <li><a href="#" class="wf-link block">📝 Permission Slips & Forms (PDF)</a></li>
+                                <li><a href="#" class="wf-link block">🙋 Volunteer Sign-Up</a></li>
+                            </ul>
+                        </div>
+
+                        <div class="mb-6 bg-white border border-gray-300 p-4 rounded">
+                            <h4 class="text-sm font-bold text-gray-800 mb-2 font-mono">⚠️ Important Reminders</h4>
+                            <ul class="space-y-3 text-sm text-gray-600">
+                                <li class="flex items-start">
+                                    <span class="mr-2">•</span>
+                                    <span><strong>Next Wed. Parish Night:</strong><br>Oct 25 @ 6:00 PM</span>
+                                </li>
+                                <li class="flex items-start">
+                                    <span class="mr-2">•</span>
+                                    <span><strong>Teen SOYO Fall Retreat:</strong><br>Registration closes Nov 1</span>
+                                </li>
+                            </ul>
+                        </div>
+
+                        <div class="mb-6">
+                            <h4 class="text-sm font-bold text-gray-500 uppercase tracking-wider mb-2 font-mono">Contact</h4>
+                            <div class="bg-white border border-gray-300 p-4 rounded text-sm text-gray-600 space-y-1">
+                                <p><strong>Youth Director:</strong> [Name]</p>
+                                <p>📧 <a href="#" class="wf-link">youth@stnicholasgr.com</a></p>
+                                <p>📞 (555) 123-4567</p>
+                                <p class="text-xs text-gray-400 mt-2">Office Hours: Tue/Thu 9am-1pm</p>
+                            </div>
+                        </div>
+
+                        <div>
+                            <h4 class="text-sm font-bold text-gray-500 uppercase tracking-wider mb-2 font-mono">Resources</h4>
+                            <a href="#" class="wf-link block">Antiochian Archdiocese Youth Resources</a>
+                            <a href="#" class="wf-link block mt-1">Orthodox Parenting Articles</a>
+                        </div>
+                    </div>
+                </div>
+            </aside>
+
+        </div>
+    </main>
+
+    <!-- FOOTER & FINAL CTA -->
+    <footer class="bg-gray-200 border-t-2 border-gray-400 py-12">
+        <div class="max-w-7xl mx-auto px-4 text-center">
+            <div class="bg-white border-2 border-dashed border-gray-400 rounded-lg p-8 max-w-2xl mx-auto mb-10">
+                <h3 class="text-xl font-bold text-gray-800 mb-2 font-mono">Support the Youth Ministry</h3>
+                <p class="text-gray-600 mb-4">Want to make a difference? Learn how you can volunteer your time or donate to our youth programs.</p>
+                <button class="wf-btn">Get Involved Today</button>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 text-sm text-gray-600 font-mono border-t border-gray-300 pt-8">
+                <div>
+                    <h4 class="font-bold text-gray-800 mb-2">St. Nicholas Church</h4>
+                    <p>123 Orthodox Way</p>
+                    <p>City, State 12345</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-gray-800 mb-2">Service Times</h4>
+                    <p>Saturday Vigil: 5:00 PM</p>
+                    <p>Sunday Liturgy: 9:30 AM</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-gray-800 mb-2">Connect</h4>
+                    <div class="flex justify-center space-x-4">
+                        <div class="wf-box w-8 h-8">[FB]</div>
+                        <div class="wf-box w-8 h-8">[IG]</div>
+                        <div class="wf-box w-8 h-8">[YT]</div>
+                    </div>
+                </div>
+            </div>
+            <div class="mt-8 text-xs text-gray-400 font-mono">
+                &copy; 2026 St. Nicholas Antiochian Orthodox Church. All rights reserved.
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
